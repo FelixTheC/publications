@@ -541,7 +541,7 @@ Is this "a developer replaced by an agent"? Not quite. It's the mechanical 80% d
 
 ---
 
-🔗 **Source:** The implementation in details [publications](https://github.com/FelixTheC/publications) under `encrypt_data_at_rest/secret_example`
+🔗 **PyPi:** The implementation as [package](https://pypi.org/project/django-secretfield/)
 📖 **Fernet spec:** [github.com/fernet/spec](https://github.com/fernet/spec)
 👉 **Blind indexes explained:** [CipherSweet docs](https://ciphersweet.paragonie.com/internals/blind-index-planning)
 
